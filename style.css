@@ -1,0 +1,433 @@
+@import url('https://fonts.googleapis.com/css2?family=Jersey+10&display=swap');
+@import "https://www.nerdfonts.com/assets/css/webfont.css";
+
+:root {
+  --blue: #006eff;
+  --dark-blue: #320046;
+  --gray: #3d3d3d;
+  --light-brown: #eec39a;
+  --lighter-brown: #f3ceac;
+  --brown: #8f563b;
+  --dark-brown: #663931;
+  --black: #222034;
+  --black-half: #22203455;
+  --white: #d1c9f0;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  margin: 0;
+  padding: 0;
+  height: fit-content;
+  box-sizing: border-box;
+  font-family: "Jersey 10", sans-serif;
+  font-size: 16pt;
+  background: linear-gradient(to bottom, var(--blue), var(--dark-blue));
+  color: var(--black);
+}
+
+::-webkit-scrollbar {
+  width: 12px;
+  background: var(--dark-blue);
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+  border-radius: 8px;
+}
+
+section ::-webkit-scrollbar {
+  background-color: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--light-brown);
+  border-radius: 8px;
+  border: 3px solid var(--brown);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  cursor: pointer;
+}
+
+#game-link {
+  font-size: 28pt;
+  padding: .5rem 2rem;
+}
+
+section {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto;
+  padding: 2rem 0 0 0;
+  width: 50%;
+}
+
+@media (max-width: 600px) {
+  section {
+    width: 70%;
+  }
+}
+
+
+  /*           */
+ /* UTILITIES */
+/*           */
+
+.cool-border {
+  border-radius: .9rem;
+  border: 16px solid transparent;
+  border-image: url('img/Moldura.png') 5 repeat;
+  image-rendering: pixelated;
+  background-color: var(--light-brown);
+  box-shadow: 0 0 15px var(--black-half);
+}
+
+.cool-button {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: .9rem;
+  border: 16px solid transparent;
+  border-image: url('img/Moldura.png') 5 repeat;
+  image-rendering: pixelated;
+  background-color: var(--light-brown);
+  color: var(--black);
+  box-shadow: 0 0 15px var(--black-half);
+  text-decoration: none;
+  padding: 0 1rem;
+  transition: all 0.1s ease;
+}
+
+.cool-button:hover{
+  transform: scale(1.05);
+  border-image: url('img/Moldura Hover.png') 5 repeat;
+}
+
+.text-1 {
+  font-size: 19pt;
+  line-height: 1.5rem;
+  color: var(--white);
+  text-align: center;
+  padding: 1rem;
+  width: 100%;
+}
+
+.title-1 {
+  font-size: 24pt;
+  text-align: center;
+  color: var(--black);
+  background-color: var(--light-brown);
+  padding: 0 2rem;
+  margin: 0;
+  color: var(--black);
+}
+
+.box {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  font-size: 16pt;
+  color: var(--black);
+  text-align: left;
+  width: 100%;
+  height: fit-content;
+  padding: 1rem 0;
+  color: var(--black);
+  padding: 1rem 2rem;
+  margin: 0;
+}
+
+.box-title {
+  font-size: 22pt;
+  text-align: left;
+  color: var(--black);
+  background-color: var(--light-brown);
+  margin: 0;
+}
+
+  /*        */
+ /* BANNER */
+/*        */
+
+#banner {
+  position: relative;
+  height: 90vh;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+}
+
+@media (max-width: 600px) {
+  #banner {
+    height: 40vh;
+  }
+}
+
+#banner-img {
+  width: 100%;
+  height: auto;
+  object-fit: cover;
+}
+
+#banner-nav {
+  display: flex;
+  width: 0;
+  height: fit-content;
+  position: fixed;
+  top: 40%;
+  right: 0;
+  transform: translateY(-50%);
+  z-index: 1000;
+  background: var(--light-brown);
+  padding: 1rem 0 1rem 1rem;
+  box-shadow: 0 .5rem 1rem rgba(0, 0, 0, 0.2);
+  border-right: none;
+  transition: width 0.3s ease;
+}
+
+#banner-nav:hover {
+  width: 14rem;
+}
+
+#banner-nav:hover ul {
+  opacity: 1;
+}
+
+#banner-nav ul {
+  opacity: 1;
+  flex-direction: column;
+  height: fit-content;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  text-align: left;
+  transition: opacity 0.3s ease;
+}
+
+#banner-nav li{
+  width: 100%;
+}
+
+#banner-nav li + li {
+  margin-top: .5rem;
+}
+
+#banner-nav a {
+  display: block;
+  width: 100%;
+  padding: 0 2rem 0 1rem;
+}
+
+
+  /*              */
+ /* SOBRE O JOGO */
+/*              */
+
+#screenshots {
+  display: flex;
+  gap: 1rem;
+  width: 100%;
+  height: fit-content;
+}
+
+#screenshots img {
+  width: 100%;
+  height: auto;
+}
+
+#characters-names {
+  display: flex;
+  flex-direction: row;
+  gap: 4rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.character-profile {
+  width: fit-content;
+  height: fit-content;
+  display: flex;
+  flex-direction: column;
+  padding: 1rem 0;
+  transition: all 0.1s ease;
+}
+
+.character-profile img {
+  width: 14rem;
+  height: auto;
+  padding: 1.5rem 1.5rem .5rem 1.5rem;
+}
+
+.character-profile .text-1 {
+  font-size: 16pt;
+  width: 14rem;
+  align-self: center;
+  margin: 0;
+  color: var(--black);
+}
+
+  /*             */
+ /* INSPIRAÇÕES */
+/*             */
+
+#inspirations-list {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  gap: 0;
+  height: fit-content;
+  overflow-x: scroll;
+  padding: 0;
+}
+
+.inspiration-card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: fit-content;
+  height: fit-content;
+}
+
+.inspiration-card img {
+  width: 16rem;
+  height: 9rem;
+}
+
+  /*              */
+ /* ATUALIZAÇÕES */
+/*              */
+
+#update-box {
+  display: flex;
+  flex-direction: column;
+  gap: .5rem;
+  padding: 1rem;
+  width: 100%;
+  height: 30rem;
+}
+
+#update-list {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  height: 100%;
+  gap: .5rem;
+  padding: 0 .5rem 0 1rem;
+  overflow-y: scroll;
+}
+
+.update-block {
+  display: flex;
+  flex-direction: row;
+  width: 100%;
+  height: fit-content;
+  box-shadow: none;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.update-block .author {
+  display: flex;
+  flex-direction: column;
+  padding: .5rem;
+  justify-content: center;
+  align-items: center;
+}
+
+.update-block .author img {
+  width: 64px;
+  height: 64px;
+}
+
+.update-block .author .name {
+  font-size: 12pt;
+}
+
+.update-block .content {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  width: 100%;
+  height: 100%;
+  padding: .5rem 1rem .5rem 2rem;
+  gap: .5rem;
+  background-color: var(--lighter-brown);
+}
+
+.update-block .content .title {
+  font-size: 20pt;
+}
+
+.update-block .content .description {
+  font-size: 14pt;
+}
+
+.update-block .content .date {
+  text-align: right;
+}
+
+.update-block .attachment {
+  position: relative;
+  display: flex;
+  justify-content: flex-start;
+  align-items: center;
+  overflow: visible;
+}
+
+.update-block .attachment img {
+  max-width: 100%;
+  border-radius: 0.5rem;
+  image-rendering: pixelated;
+  width: 50%;
+  height: auto;
+}
+
+  /*           */
+ /* SOBRE NÓS */
+/*           */
+
+#profile-cards {
+  display: flex;
+  flex-direction: row;
+  gap: 1rem;
+  overflow-x: scroll;
+  width: 100%;
+}
+
+.profile-card {
+  display: flex;
+  flex-direction: column;
+  flex: 0 0 15rem;
+  height: 22rem;
+  justify-content: flex-start;
+  align-items: center;
+  padding: .5rem;
+  gap: 1rem;
+}
+
+.profile-card p {
+  text-align: left;
+}
+
+.profile-card img {
+  width: auto;
+  height: 8rem;
+}

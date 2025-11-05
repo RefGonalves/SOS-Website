@@ -1,0 +1,331 @@
+[
+    {
+        "author": "Marianna",
+        "title": "Sistema de interação/diálogo",
+        "content": [
+        "Implementado um sistema de interação com placas que inicia diálogos."
+        ],
+        "date": "02.11.2025",
+        "attachment": "img/updates/update31.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Idle do Oliver",
+        "content": [
+        "Todas as direções."
+        ],
+        "date": "02.11.2025",
+        "attachment": "img/updates/update30.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Idle do Simon",
+        "content": [
+        "Todas as direções."
+        ],
+        "date": "02.11.2025",
+        "attachment": "img/updates/update29.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Pulinho do Oliver para cima",
+        "content": [
+        "Direção para cima."
+        ],
+        "date": "02.11.2025",
+        "attachment": "img/updates/update28.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Pulinho do Oliver para baixo",
+        "content": [
+        "Direção para baixo."
+        ],
+        "date": "02.11.2025",
+        "attachment": "img/updates/update27.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Pulinho do Oliver",
+        "content": [
+        "Direção para os lados."
+        ],
+        "date": "01.11.2025",
+        "attachment": "img/updates/update26.gif"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Animação da água",
+        "content": [
+        "Adicionado o tileset animado da água.",
+        "Ajustes no sprite de caixa.",
+        "Correções de alguns bugs."
+        ],
+        "date": "29.10.2025",
+        "attachment": "img/updates/update25.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Pulinho do Simon para baixo",
+        "content": [
+        "Direção para baixo."
+        ],
+        "date": "26.10.2025",
+        "attachment": "img/updates/update24.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Pulinho do Simon para cima",
+        "content": [
+        "Direção para cima."
+        ],
+        "date": "26.10.2025",
+        "attachment": "img/updates/update23.gif"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Animações e tiles + Menu de pausa placeholder",
+        "content": [
+        "Aplicação parcial de tiles e animações.",
+        "Adicionado menu que reinicia a fase e fecha o jogo.",
+        "Transição para o tileset das alavancas.",
+        "Adicionados os sprites básicos e teste de animação.",
+        "Adição parcial de tiles."
+        ],
+        "date": "25.10.2025",
+        "attachment": "img/updates/update22.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Sprite de pulinho do Simon",
+        "content": [
+        "Esquerda e direita."
+        ],
+        "date": "25.10.2025",
+        "attachment": "img/updates/update21.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Animação do Simon andando",
+        "content": [
+        "Animação do gato andando para a esquerda e para a direita."
+        ],
+        "date": "25.10.2025",
+        "attachment": "img/updates/update20.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Oliver Sprite",
+        "content": [
+        "3 direções do sprite do cachorro sem a animação."
+        ],
+        "date": "25.10.2025",
+        "attachment": "img/updates/update19.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Simon Sprite",
+        "content": [
+        "3 direções do sprite do gato sem a animação."
+        ],
+        "date": "25.10.2025",
+        "attachment": "img/updates/update18.gif"
+    },
+    {
+        "author": "Ref",
+        "title": "Iniciação do fórum",
+        "content": [
+        "Banner placeholder.",
+        "Sobre o jogo.",
+        "Introdução dos personagens.",
+        "Navbar lateral.",
+        "Botão de link do jogo."
+        ],
+        "date": "24.10.2025",
+        "attachment": "img/updates/update17.png"
+    },
+    {
+        "author": "Ref",
+        "title": "Progresso no GDD 3",
+        "content": [
+        "+ Atravessando paredes.",
+        "+ Apertando alavancas. <- Planejamento: continuar depois de criar o fórum."
+        ],
+        "date": "24.10.2025",
+        "attachment": "img/updates/update16.png"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Mecanismos e alavancas",
+        "content": [
+        "Implementadas as alavancas.",
+        "Implementadas paredes que desativam ao apertar alavanca.",
+        "Buraco que só o gato consegue passar.",
+        "Implementar animação de transição das paredes desativando.",
+        "Pensar em um feedback para realização do input do gato na hora de puxar a alavanca."
+        ],
+        "date": "24.10.2025",
+        "attachment": "img/updates/update15.gif"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Reiniciando fases",
+        "content": [
+        "O botão ESC reinicia fases e a posição das caixas.",
+        "Devemos implementar ainda a UI, essa é temporária."
+        ],
+        "date": "23.10.2025",
+        "attachment": "img/updates/update14.gif"
+    },
+    {
+        "author": "Ref",
+        "title": "Organização do Trello",
+        "content": [
+        "Implementação da coluna 💭 EXPECTATIONS.",
+        "Adição dos cartões sobre os cenários.",
+        "Conexão de membros da equipe com suas respectivas tarefas.",
+        "Criação de novas tags (Game Design, Arte, Programação).",
+        "Definição de novas tarefas para cada integrante do grupo."
+        ],
+        "date": "23.10.2025",
+        "attachment": "img/updates/update13.png"
+    },
+    {
+        "author": "Ref",
+        "title": "Progresso no GDD 2",
+        "content": [
+        "> Ordem dos tópicos ajustada.",
+        "+ Histórico do documento.",
+        "+ Referências e links.",
+        "> Tópico 'passando de fase' modificado para se adequar ao que foi decidido.",
+        "+ Estética e mundo.",
+        "+ Simon e Oliver.",
+        "Planejamento: Elaborar um pouco mais dos personagens e especificar cada uma das mecânicas que eles são capazes de fazer."
+        ],
+        "date": "22.10.2025",
+        "attachment": "img/updates/update12.png"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Troca de níveis",
+        "content": [
+        "Mudar de fase ao chegar num tile (precisa de refinamento).",
+        "Mudança na estrutura de níveis com um nodo principal e vários outros para níveis diferentes.",
+        "Correção de bugs."
+        ],
+        "date": "22.10.2025",
+        "attachment": "img/updates/update11.gif"
+    },
+    {
+        "author": "Guilherme",
+        "title": "Paleta de cores",
+        "content": [
+        "Definição da paleta de cores para os sprites do jogo."
+        ],
+        "date": "21.10.2025",
+        "attachment": "img/updates/update10.png"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Caixa e troca de câmera",
+        "content": [
+        "Ao ser empurrada para um tile de água, a caixa cai dentro dela e a colisão pro gato é desfeita.",
+        "A câmera muda de posição conforme o jogador ativo"
+        ],
+        "date": "21.10.2025"
+    },
+    {
+        "author": "Ref",
+        "title": "Progresso no GDD 1",
+        "content": [
+        "> Ordem dos tópicos ajustada.",
+        "> Header alinhado à direita e tamanho diminuído.",
+        "+ Inspirações e gameplay.",
+        "+ Mecânicas: Empurrando caixas, passando de fase, reiniciando a fase, movimentando, controlando personagens.",
+        "Planejamento: Preencher os dois personagens inicias do jogo e falar sobre a estética."
+        ],
+        "date": "21.10.2025",
+        "attachment": "img/updates/update8.png"
+    },
+    {
+        "author": "Ref",
+        "title": "Entrega do Concept Docs",
+        "content": [
+        "Estruturação do documento de High Concept.",
+        "Visão geral do jogo.",
+        "Declaração de algumas inspirações.",
+        "Entrega da atividade."
+        ],
+        "date": "20.10.2025",
+        "attachment": "img/updates/update7.png"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Câmera+, caixa",
+        "content": [
+        "Ajustes no código da câmera.",
+        "Implementação do objeto de caixa, que se move com o empurrão do cachorro."
+        ],
+        "date": "20.10.2025",
+        "attachment": "img/updates/update6.gif"
+    },
+    {
+        "author": "Bianca",
+        "title": "Rascunhos da pixel art",
+        "content": [
+        "Criação de rascunhos da pixel art de cada um dos dois personagens.",
+        "Rascunhos de alguns tiles para usar de referência."
+        ],
+        "date": "19.10.2025",
+        "attachment": "img/updates/update5.png"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Câmera",
+        "content": [
+        "Implementação (incompleta) da câmera.",
+        "Movimentação da câmera ao trocar de sala.",
+        "Tem uma deformação dos pixels, pode ser a ver com o fps."
+        ],
+        "date": "18.10.2025",
+        "attachment": "img/updates/update4.gif"
+    },
+    {
+        "author": "Nicolas",
+        "title": "Movimentação, tiles e colisões",
+        "content": [
+        "Definição do tamanho dos tiles em 24px.",
+        "Criação do tilemap.",
+        "Criação dos dois personagens, troca de controle entre eles.",
+        "Teste de colisões específicas para cada personagem com layer masks.",
+        "Movimentação dos personagens entre cada tile."
+        ],
+        "date": "17.10.2025",
+        "attachment": "img/updates/update3.png"
+    },
+    {
+        "author": "Ref",
+        "title": "Relatório da reunião",
+        "content": [
+        "Discutimos um pouco de como vai ser o progresso do desenvolvimento do jogo.",
+        "Anotamos algumas metas e objetivos.",
+        "Planejamos algumas coisas para as próximas aulas.",
+        "Definimos os nomes dos personagens.",
+        "Compartilhamos as expectativas de design de cada personagem.",
+        "Decidimos a organização dos cenários e as mecânicas usadas neles."
+        ],
+        "date": "16.10.2025",
+        "attachment": "img/updates/update2.png"
+    },
+    {
+        "author": "Ref",
+        "title": "Iniciando um GDD",
+        "content": [
+        "+ Criação do documento.",
+        "+ Organização dos tópicos.",
+        "+ Visão geral: Proposta, público-alvo, plataforma, gênero e expectativas."
+        ],
+        "date": "10.10.2025",
+        "attachment": "img/updates/update1.png"
+    }
+]
