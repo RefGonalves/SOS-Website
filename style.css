@@ -321,7 +321,7 @@ section {
   gap: .5rem;
   padding: 1rem;
   width: 100%;
-  height: 30rem;
+  height: 90vh;
 }
 
 #update-list {
@@ -399,6 +399,27 @@ section {
   width: 50%;
   height: auto;
 }
+
+.cool-button-attachment {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: .9rem;
+  gap: .5rem;
+  border: 16px solid transparent;
+  border-image: url('img/Moldura.png') 5 repeat;
+  image-rendering: pixelated;
+  background-color: var(--light-brown);
+  color: var(--black);
+  text-decoration: none;
+  padding: 0 1rem;
+  transition: all 0.1s ease;
+}
+
+.cool-button-attachment:hover{
+  border-image: url('img/Moldura Hover.png') 5 repeat;
+}
+
 
   /*           */
  /* SOBRE NÓS */

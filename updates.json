@@ -1,12 +1,201 @@
 [
     {
+        "author": "Ref",
+        "title": "Arte dos menus",
+        "content": [
+        "Foram feitas as seguintes artes para os menus do jogo:", "Fonte;", "Caixas para os botões do menu de pausa;", "Seta (botão de voltar);", "Patinha para o slider de volume.", "Edit: A logo vai ser feita mais pro final do desenvolvimento. Preciso que mais alguém faça o background do menu."
+        ],
+        "date": "24.11.2025",
+        "attachments": ["img/updates/update54.png"]
+    },
+    {
+        "author": "Ref",
+        "title": "Relatório de reunião 3",
+        "content": [
+        "Nos reunimos e discutimos sobre:", "O que cada um fez desde a última reunião.", "O que temos até agora, no geral.", "O que teremos de mecânicas para as próximas fases.", "Quais são as tarefas de cada um.", "Definição de datas limites para cada entrega."
+        ],
+        "date": "23.11.2025",
+        "attachments": ["docs/reuniao 23.11.pdf"]
+    },
+    {
+        "author": "Nicolas",
+        "title": "Animações do Simon",
+        "content": [
+        "Animações do Simon tocando a alavanca.", "Merge de branches no Git.", "Correção de alguns bugs."
+        ],
+        "date": "22.11.2025",
+        "attachments": ["img/updates/update53.gif"]
+    },
+    {
+        "author": "Ref",
+        "title": "Níveis 6 e 10",
+        "content": [
+        "+ Cridos os níveis 6 e 10 do jogo.", "!! Correção de alguns bugs de alinhamento dos nodos de nível na Main.", "!! Anotados alguns bugs acontecendo com os personagens e com as caixas."
+        ],
+        "date": "21.11.2025",
+        "attachments": ["img/updates/update52.png"]
+    },
+    {
+        "author": "Guilherme",
+        "title": "Novos tiles para os esgotos",
+        "content": [
+        "Fiz mais alguns tiles para serem utilizados nos níveis dos esgotos, sendo eles:", "Mais tiles de paredes, chão, canos, etc.", "Tiles para a saída dos níveis", "Adição dos canos saindo do chão no antigo tileset."
+        ],
+        "date": "21.11.2025",
+        "attachments": ["img/updates/update49.png", "img/updates/update50.png", "img/updates/update51.png"]
+    },
+    {
+        "author": "Bianca",
+        "title": "Animação da alavanca Simon",
+        "content": [
+        "Feitos os sprites das quatro direções do Simon apertando alavancas."
+        ],
+        "date": "21.11.2025",
+        "attachments": ["img/updates/update48.gif"]
+    },
+    {
+        "author": "Nicolas",
+        "title": "Animações do Oliver + Caixa que move com Simon",
+        "content": [
+        "Implementadas as animações do Oliver na água e empurrando caixas (precisa de correção de alguns bugs relacionados).", "Implementada mecânica de uma caixa que move com o Simon em cima da água."
+        ],
+        "date": "21.11.2025",
+        "attachments": ["img/updates/update47.gif"]
+    },
+    {
+        "author": "Bianca",
+        "title": "Animações Oliver nadando",
+        "content": [
+        "Feitas as animações do Oliver nadando dentro da água, já que as antigas estavam meio estranhas."
+        ],
+        "date": "21.11.2025",
+        "attachments": ["img/updates/update46.gif"]
+    },
+    {
+        "author": "Ref",
+        "title": "5 níveis + att tileset",
+        "content": [
+        "+ Adicionei 5 níveis ao jogo.", "+ Adicionei mais opções de tiles de cano + parede facilmente adicionáveis ao cenário."
+        ],
+        "date": "20.11.2025",
+        "attachments": ["img/updates/update45.png"]
+    },
+    {
+        "author": "Nicolas",
+        "title": "Retratos dos personagens",
+        "content": [
+        "Adição de retratos dos personagens que alternam conforme qual personagem está selecionado."
+        ],
+        "date": "17.11.2025",
+        "attachments": ["img/updates/update44.gif"]
+    },
+    {
+        "author": "Ref",
+        "title": "Tileset corrigido + 2 níveis iniciais",
+        "content": [
+        "!! O tileset das paredes tava ao contrário, então eu corrigi os sprites.", "+ Além disso, fiz dois níveis iniciais testando a passagem de fase: tá funcionando.", "!! Ajustei também os sprites de água para encher menos o saco na hora de pintar níveis pela Godot."
+        ],
+        "date": "15.11.2025",
+        "attachments": ["img/updates/update41.png", "img/updates/update42.png", "img/updates/update43.png"]
+    },
+    {
+        "author": "Nicolas",
+        "title": "Animação de empurrar caixa",
+        "content": [
+        "Animação do Oliver empurrando caixas parcialmente implementada.", "Y sorting adicionado aos jogadores.", "Correção de bugs."
+        ],
+        "date": "15.11.2025",
+        "attachments": ["img/updates/update40.gif"]
+    },
+    {
+        "author": "Guilherme",
+        "title": "Tileset atualizado",
+        "content": [
+        "Feitas atualizações no tileset do esgoto, com template adequado e sem espaços vazios sem necessidade.."
+        ],
+        "date": "14.11.2025",
+        "attachments": ["img/updates/update39.png"]
+    },
+    {
+        "author": "Guilherme",
+        "title": "Sprites da caixa móvel",
+        "content": [
+        "Feitos os sprites da caixa móvel com uma cor diferente de caixa normal, pra demonstrar uma diferença de função."
+        ],
+        "date": "14.11.2025",
+        "attachments": ["img/updates/update37.png", "img/updates/update38.png"]
+    },
+    {
+        "author": "Ref",
+        "title": "Tilesets ajustados dentro da Godot",
+        "content": [
+        "Ajustei alguns tilesets (o da borda da água + caixa na água) porque o comprimento da imagem estava atrapalhando no processo de selecionar um tile e outro.", "Além disso, juntei todos os atlas em um só e salvei como um resource para usar em todos os tilemaps."
+        ],
+        "date": "13.11.2025",
+        "attachments": [""]
+    },
+    {
+        "author": "Bianca",
+        "title": "Oliver empurrando caixa",
+        "content": [
+        "Feitos os sprites das quatro direções do Oliver empurrando caixas."
+        ],
+        "date": "11.11.2025",
+        "attachments": ["img/updates/update36.gif"]
+    },
+    {
+        "author": "Bianca",
+        "title": "Portraits Simon e Oliver",
+        "content": [
+        "Feitos os portraits da UI dos dois personagens."
+        ],
+        "date": "10.11.2025",
+        "attachments": ["img/updates/update34.png", "img/updates/update35.png"]
+    },
+    {
+        "author": "Nicolas",
+        "title": "Guia do designer de níveis",
+        "content": [
+        "Arquivo salvo no Discord."
+        ],
+        "date": "10.11.2025",
+        "attachments": ["https://docs.google.com/document/d/1Cnvx8fhyc82Tc5o_hKUMi5O4nYXL4xbpfipY9fvVzFQ/edit?usp=sharing"]
+    },
+    {
+        "author": "Nicolas",
+        "title": "Alavancas alternadas",
+        "content": [
+        "Adicionadas alavancas que alternam as paredes que elas ativam/desativam.", "Sistema que previne o jogador de ficar preso dentro das paredes.", "Gif com a cor errada, por algum motivo."
+        ],
+        "date": "09.11.2025",
+        "attachments": ["img/updates/update33.gif"]
+    },
+    {
+        "author": "Ref",
+        "title": "Sprites das bordas de botões e caixas de texto + fonte do jogo",
+        "content": [
+        "Observações de uso:", "O uso primário do sprite vai ser com os arquivos com a palavra full, que tem o fundo preenchido com a cor correta.","Note que a versão hover tem o fundo mais escurecido para parecer que o botão tá levemente pressionado.", "Os arquivos com a palavra hollow são apenas para usos específicos que só a borda seja necessária.", "Aplicar os sprites com a renderização NEAREST da textura para não ter anti-aliasing ferrando a pixel art.", "Aplicar os sprites com nine-slice, com a ideia de manter a proporção da arte sem esticar coisas desnecessárias."
+        ],
+        "date": "09.11.2025",
+        "attachments": ["img/updates/update32.png"]
+    },
+    {
+        "author": "Ref",
+        "title": "Fórum de desenvolvimento",
+        "content": [
+        "Código pronto, só polir."
+        ],
+        "date": "04.11.2025",
+        "attachments": [""]
+    },
+    {
         "author": "Marianna",
         "title": "Sistema de interação/diálogo",
         "content": [
         "Implementado um sistema de interação com placas que inicia diálogos."
         ],
         "date": "02.11.2025",
-        "attachment": "img/updates/update31.gif"
+        "attachments": ["img/updates/update31.gif"]
     },
     {
         "author": "Bianca",
@@ -15,7 +204,7 @@
         "Todas as direções."
         ],
         "date": "02.11.2025",
-        "attachment": "img/updates/update30.gif"
+        "attachments": ["img/updates/update30.gif"]
     },
     {
         "author": "Bianca",
@@ -24,7 +213,7 @@
         "Todas as direções."
         ],
         "date": "02.11.2025",
-        "attachment": "img/updates/update29.gif"
+        "attachments": ["img/updates/update29.gif"]
     },
     {
         "author": "Bianca",
@@ -33,7 +222,7 @@
         "Direção para cima."
         ],
         "date": "02.11.2025",
-        "attachment": "img/updates/update28.gif"
+        "attachments": ["img/updates/update28.gif"]
     },
     {
         "author": "Bianca",
@@ -42,7 +231,7 @@
         "Direção para baixo."
         ],
         "date": "02.11.2025",
-        "attachment": "img/updates/update27.gif"
+        "attachments": ["img/updates/update27.gif"]
     },
     {
         "author": "Bianca",
@@ -51,7 +240,7 @@
         "Direção para os lados."
         ],
         "date": "01.11.2025",
-        "attachment": "img/updates/update26.gif"
+        "attachments": ["img/updates/update26.gif"]
     },
     {
         "author": "Nicolas",
@@ -62,7 +251,7 @@
         "Correções de alguns bugs."
         ],
         "date": "29.10.2025",
-        "attachment": "img/updates/update25.gif"
+        "attachments": ["img/updates/update25.gif"]
     },
     {
         "author": "Bianca",
@@ -71,7 +260,7 @@
         "Direção para baixo."
         ],
         "date": "26.10.2025",
-        "attachment": "img/updates/update24.gif"
+        "attachments": ["img/updates/update24.gif"]
     },
     {
         "author": "Bianca",
@@ -80,7 +269,7 @@
         "Direção para cima."
         ],
         "date": "26.10.2025",
-        "attachment": "img/updates/update23.gif"
+        "attachments": ["img/updates/update23.gif"]
     },
     {
         "author": "Nicolas",
@@ -93,7 +282,7 @@
         "Adição parcial de tiles."
         ],
         "date": "25.10.2025",
-        "attachment": "img/updates/update22.gif"
+        "attachments": ["img/updates/update22.gif"]
     },
     {
         "author": "Bianca",
@@ -102,7 +291,7 @@
         "Esquerda e direita."
         ],
         "date": "25.10.2025",
-        "attachment": "img/updates/update21.gif"
+        "attachments": ["img/updates/update21.gif"]
     },
     {
         "author": "Bianca",
@@ -111,7 +300,7 @@
         "Animação do gato andando para a esquerda e para a direita."
         ],
         "date": "25.10.2025",
-        "attachment": "img/updates/update20.gif"
+        "attachments": ["img/updates/update20.gif"]
     },
     {
         "author": "Bianca",
@@ -120,7 +309,7 @@
         "3 direções do sprite do cachorro sem a animação."
         ],
         "date": "25.10.2025",
-        "attachment": "img/updates/update19.gif"
+        "attachments": ["img/updates/update19.gif"]
     },
     {
         "author": "Bianca",
@@ -129,7 +318,7 @@
         "3 direções do sprite do gato sem a animação."
         ],
         "date": "25.10.2025",
-        "attachment": "img/updates/update18.gif"
+        "attachments": ["img/updates/update18.gif"]
     },
     {
         "author": "Ref",
@@ -142,7 +331,7 @@
         "Botão de link do jogo."
         ],
         "date": "24.10.2025",
-        "attachment": "img/updates/update17.png"
+        "attachments": ["img/updates/update17.png"]
     },
     {
         "author": "Ref",
@@ -152,7 +341,7 @@
         "+ Apertando alavancas. <- Planejamento: continuar depois de criar o fórum."
         ],
         "date": "24.10.2025",
-        "attachment": "img/updates/update16.png"
+        "attachments": ["img/updates/update16.png", "https://docs.google.com/document/d/1Qdj0Z0QpNTcfed2BW8NUkWigBJlaUnzNPCzBxojc_1I/edit?usp=drivesdk"]
     },
     {
         "author": "Nicolas",
@@ -165,7 +354,7 @@
         "Pensar em um feedback para realização do input do gato na hora de puxar a alavanca."
         ],
         "date": "24.10.2025",
-        "attachment": "img/updates/update15.gif"
+        "attachments": ["img/updates/update15.gif"]
     },
     {
         "author": "Nicolas",
@@ -175,7 +364,7 @@
         "Devemos implementar ainda a UI, essa é temporária."
         ],
         "date": "23.10.2025",
-        "attachment": "img/updates/update14.gif"
+        "attachments": ["img/updates/update14.gif"]
     },
     {
         "author": "Ref",
@@ -188,7 +377,7 @@
         "Definição de novas tarefas para cada integrante do grupo."
         ],
         "date": "23.10.2025",
-        "attachment": "img/updates/update13.png"
+        "attachments": ["img/updates/update13.png"]
     },
     {
         "author": "Ref",
@@ -203,7 +392,7 @@
         "Planejamento: Elaborar um pouco mais dos personagens e especificar cada uma das mecânicas que eles são capazes de fazer."
         ],
         "date": "22.10.2025",
-        "attachment": "img/updates/update12.png"
+        "attachments": ["img/updates/update12.png", "https://docs.google.com/document/d/1Qdj0Z0QpNTcfed2BW8NUkWigBJlaUnzNPCzBxojc_1I/edit?usp=drivesdk"]
     },
     {
         "author": "Nicolas",
@@ -214,7 +403,7 @@
         "Correção de bugs."
         ],
         "date": "22.10.2025",
-        "attachment": "img/updates/update11.gif"
+        "attachments": ["img/updates/update11.gif"]
     },
     {
         "author": "Guilherme",
@@ -223,7 +412,7 @@
         "Definição da paleta de cores para os sprites do jogo."
         ],
         "date": "21.10.2025",
-        "attachment": "img/updates/update10.png"
+        "attachments": ["img/updates/update10.png"]
     },
     {
         "author": "Nicolas",
@@ -232,7 +421,8 @@
         "Ao ser empurrada para um tile de água, a caixa cai dentro dela e a colisão pro gato é desfeita.",
         "A câmera muda de posição conforme o jogador ativo"
         ],
-        "date": "21.10.2025"
+        "date": "21.10.2025",
+        "attachments": [""]
     },
     {
         "author": "Ref",
@@ -245,7 +435,7 @@
         "Planejamento: Preencher os dois personagens inicias do jogo e falar sobre a estética."
         ],
         "date": "21.10.2025",
-        "attachment": "img/updates/update8.png"
+        "attachments": ["img/updates/update8.png", "https://docs.google.com/document/d/1Qdj0Z0QpNTcfed2BW8NUkWigBJlaUnzNPCzBxojc_1I/edit?usp=drivesdk"]
     },
     {
         "author": "Ref",
@@ -257,7 +447,7 @@
         "Entrega da atividade."
         ],
         "date": "20.10.2025",
-        "attachment": "img/updates/update7.png"
+        "attachments": ["img/updates/update7.png"]
     },
     {
         "author": "Nicolas",
@@ -267,7 +457,7 @@
         "Implementação do objeto de caixa, que se move com o empurrão do cachorro."
         ],
         "date": "20.10.2025",
-        "attachment": "img/updates/update6.gif"
+        "attachments": ["img/updates/update6.gif"]
     },
     {
         "author": "Bianca",
@@ -277,7 +467,7 @@
         "Rascunhos de alguns tiles para usar de referência."
         ],
         "date": "19.10.2025",
-        "attachment": "img/updates/update5.png"
+        "attachments": ["img/updates/update5.png"]
     },
     {
         "author": "Nicolas",
@@ -288,7 +478,7 @@
         "Tem uma deformação dos pixels, pode ser a ver com o fps."
         ],
         "date": "18.10.2025",
-        "attachment": "img/updates/update4.gif"
+        "attachments": ["img/updates/update4.gif"]
     },
     {
         "author": "Nicolas",
@@ -301,7 +491,7 @@
         "Movimentação dos personagens entre cada tile."
         ],
         "date": "17.10.2025",
-        "attachment": "img/updates/update3.png"
+        "attachments": ["img/updates/update3.png"]
     },
     {
         "author": "Ref",
@@ -315,7 +505,7 @@
         "Decidimos a organização dos cenários e as mecânicas usadas neles."
         ],
         "date": "16.10.2025",
-        "attachment": "img/updates/update2.png"
+        "attachments": ["img/updates/update2.png", "docs/reuniao 16.10.pdf"]
     },
     {
         "author": "Ref",
@@ -326,6 +516,6 @@
         "+ Visão geral: Proposta, público-alvo, plataforma, gênero e expectativas."
         ],
         "date": "10.10.2025",
-        "attachment": "img/updates/update1.png"
+        "attachments": ["img/updates/update1.png", "https://docs.google.com/document/d/1Qdj0Z0QpNTcfed2BW8NUkWigBJlaUnzNPCzBxojc_1I/edit?usp=drivesdk"]
     }
 ]
